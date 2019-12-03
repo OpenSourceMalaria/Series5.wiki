@@ -10,6 +10,8 @@
 
 [[General Comments]]
 
+[[Opening Screen of Inherited Compounds]]
+
 ### Physicochemical/Metabolic Parameters
 
 [[Physicochem/metabolism/PK]]
