@@ -1,1 +1,1 @@
-Welcome to the Series5 wiki!
+Welcome to the wiki for OSM Series 5. To navigate, please use the menu on the right.
