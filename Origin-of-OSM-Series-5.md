@@ -16,7 +16,7 @@ Below are the compounds synthesized at University College London that showed ant
 
 **6-Hydroxy-1-phenyl-1,2,3,4-tetrahydro-isoquinoline (IIIa, RR-A)**
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series5/blob/master/RR-A.png?raw=true" align="centre" height="190" ></a>
+<img src="https://github.com/OpenSourceMalaria/Series5/blob/master/RR-A.png?raw=true" align="centre" height="190" ></a>
 
 SMILES: OC(C=C1CCN2)=CC=C1[C@@H]2C3=CC=CC=C3.O=CC(F)(F)F
 
