@@ -34,9 +34,7 @@ InChI: InChI=1S/C14H19NO.ClH/c16-12-4-5-13-11(10-12)6-9-15-14(13)7-2-1-3-8-14;/h
 
 InChI Key: UPSOQYNICIHNTL-UHFFFAOYSA-N
 
-A list of all the other samples synthesized by Professor Helen Hailes at the Department of Chemistry at University College London is attached below.
-
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series5/blob/master/THIQ%20compounds.png?raw=true" align="centre" height="190" ></a>
+A graphical list of all the other samples synthesized by Professor Helen Hailes at the Department of Chemistry at University College London can be seen [here](https://github.com/OpenSourceMalaria/Series5/blob/master/THIQ%20compounds.png?raw=true)
 
 
 
